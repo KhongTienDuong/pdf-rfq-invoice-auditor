@@ -1,0 +1,6 @@
+code,description,contract_unit_price,max_allowed_pct_variance,allowed
+FRT-OCEAN-40HC,Ocean Freight 40ft HC Container (HPH -> LAX),2450.00,1.0,true
+THC-DEST,Destination Terminal Handling Charge,420.00,0.5,true
+FSC-FUEL,Fuel Surcharge (Contract Capped),180.00,2.0,true
+CUS-CLEAR,Customs Brokerage Clearance Fee,135.00,0.5,true
+DET-WAIT,Port Detention / Waiting Fee (Requires Pre-Approval),0.00,0.0,false

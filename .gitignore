@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+demo_output/
+.DS_Store
+SOCIAL_AND_OUTREACH_KIT.md
